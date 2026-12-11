@@ -1,0 +1,18 @@
+package module1_TestClass;
+
+import org.testng.annotations.Test;
+
+public class Module2Test {
+	@Test(groups = "smoke")
+	public void t4() {
+		System.out.println("test4");
+	}
+	@Test(groups = "smoke")
+	public void t5() {
+		System.out.println("test5");
+	}
+	@Test(groups = "regression")
+	public void t6() {
+		System.out.println("test6");
+	}
+}
