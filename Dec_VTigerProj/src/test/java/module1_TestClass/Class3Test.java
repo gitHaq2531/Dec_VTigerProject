@@ -16,7 +16,7 @@ public class Class3Test {
 		System.out.println("TE2 updated");
 		System.out.println("TE1 updated");
 		System.out.println("TE3");
-		System.out.println("TE ");
+		System.out.println("TL urgent update");
 
 	}
 
