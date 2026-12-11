@@ -10,6 +10,7 @@ public class Module2Test {
 	@Test(groups = "smoke")
 	public void t5() {
 		System.out.println("test5");
+		System.out.println("Update testing");
 	}
 	@Test(groups = "regression")
 	public void t6() {
